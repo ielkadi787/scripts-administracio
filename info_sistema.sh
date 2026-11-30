@@ -5,6 +5,6 @@ uname -a
 echo "=== US DE DISC DE LA PARTICIO ==="
 df -h /
 echo "=== US DE LA MEMORIA RAM ==="
-fre -h
+free -h
 echo "=== PROCESSOS AMB MÉS CONSUM DE RAM"
 ps aux --sort=-%mem | head -n 6
